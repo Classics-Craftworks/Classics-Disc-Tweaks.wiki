@@ -1,7 +1,5 @@
 Welcome to the Classic's Disc Tweaks wiki!
 
-## Changes
-
 ## What the pack does
 
 * Makes all vanilla music discs 1 pixel wider
