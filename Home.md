@@ -9,6 +9,6 @@ Welcome to the Classic's Disc Tweaks wiki!
 
 ## Versions
 
-Here you can find a list of all previous versions of the data pack & mod.
+Here you can find a list of all previous versions of the resource pack.
 
 * [Versions](https://github.com/Classic36-Media/Classics-Disc-Tweaks/wiki/Versions)
