@@ -16,9 +16,9 @@
 ## 1.19
 | Minecraft Version | Pack Version |
 | :--: | :--: |
-| **1.19.4** |  [**v0.3.0**](https://github.com/Classic36-Media/Classics-Disc-Tweaks/releases/tag/v0.3.0) |
-| **1.19.3** |  [**v0.3.0-beta2**](https://github.com/Classic36-Media/Classics-Disc-Tweaks/releases/tag/v0.3.0-beta2) |
-| **1.19 - 1.19.2** |  [**v0.3.0-beta1**](https://github.com/Classic36-Media/Classics-Disc-Tweaks/releases/tag/v0.3.0-beta1) |
+| **1.19.4** |  [**v0.3.2**](https://github.com/Classic36-Media/Classics-Disc-Tweaks/releases/tag/v0.3.2) |
+| **1.19.3** |  [**v0.3.1**](https://github.com/Classic36-Media/Classics-Disc-Tweaks/releases/tag/v0.3.1) |
+| **1.19 - 1.19.2** |  [**v0.3.0**](https://github.com/Classic36-Media/Classics-Disc-Tweaks/releases/tag/v0.3.0) |
 
 ## 1.18
 | Minecraft Version | Pack Version |
