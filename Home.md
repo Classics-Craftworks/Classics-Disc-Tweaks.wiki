@@ -12,3 +12,7 @@ Welcome to the Classic's Disc Tweaks wiki!
 Here you can find a list of all previous versions of the resource pack.
 
 * [Versions](https://github.com/Classic36-Media/Classics-Disc-Tweaks/wiki/Versions)
+
+***
+
+###### Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
