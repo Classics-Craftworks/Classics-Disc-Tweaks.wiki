@@ -1,7 +1,7 @@
 ## 1.21
 | Minecraft Version | Pack Version |
 | :--: | :--: |
-| 1.21.4 - 25w16a |  [v1.4.0-beta2](https://github.com/Classic36-Media/Classics-Disc-Tweaks/releases/tag/v1.4.0-beta2) |
+| 1.21.4 - 25w17a |  [v1.4.0-beta3](https://github.com/Classic36-Media/Classics-Disc-Tweaks/releases/tag/v1.4.0-beta3) |
 | **1.21.4 - 1.21.5** |  [**v1.3.0**](https://github.com/Classic36-Media/Classics-Disc-Tweaks/releases/tag/v1.3.0) |
 | 25w02a - 1.21.5-rc2 |  [v1.3.0-pre1](https://github.com/Classic36-Media/Classics-Disc-Tweaks/releases/tag/v1.3.0-pre1) |
 | 1.21.4 |  [v1.2.0](https://github.com/Classic36-Media/Classics-Disc-Tweaks/releases/tag/v1.2.0) |
