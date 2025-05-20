@@ -1,13 +1,13 @@
 ## 1.21
 | Minecraft Version | Pack Version |
 | :--: | :--: |
-| 25w15a - 25w20a |  [v2.0.0-beta2](https://github.com/Classic36-Media/Classics-Disc-Tweaks/releases/tag/v2.0.0-beta2) |
-| **1.21 - 1.21.5** |  [**v2.0.0-beta2**](https://github.com/Classic36-Media/Classics-Disc-Tweaks/releases/tag/v2.0.0-beta2) |
+| 25w15a - 25w21a |  [v2.0.0-beta3](https://github.com/Classic36-Media/Classics-Disc-Tweaks/releases/tag/v2.0.0-beta3) |
+| **1.21 - 1.21.5** |  [**v2.0.0-beta3**](https://github.com/Classic36-Media/Classics-Disc-Tweaks/releases/tag/v2.0.0-beta3) |
 
 ## 1.20
 | Minecraft Version | Pack Version |
 | :--: | :--: |
-| **1.20.2 - 1.20.6** |  [**v2.0.0-beta2**](https://github.com/Classic36-Media/Classics-Disc-Tweaks/releases/tag/v2.0.0-beta2) |
+| **1.20.2 - 1.20.6** |  [**v2.0.0-beta3**](https://github.com/Classic36-Media/Classics-Disc-Tweaks/releases/tag/v2.0.0-beta3) |
 | **1.20 - 1.20.1** |  [**v0.4.3**](https://github.com/Classic36-Media/Classics-Disc-Tweaks/releases/tag/v0.4.3) |
 
 ## 1.19
