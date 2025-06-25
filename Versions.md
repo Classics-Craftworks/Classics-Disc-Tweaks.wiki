@@ -7,7 +7,7 @@
 ## 1.20
 | Minecraft Version | Pack Version |
 | :--: | :--: |
-| **1.20.2 - 1.20.6** |  [v2.1.0-beta1](https://github.com/Classic36-Media/Classics-Disc-Tweaks/releases/tag/v2.1.0-beta1) |
+| 1.20.2 - 1.20.6 |  [v2.1.0-beta1](https://github.com/Classic36-Media/Classics-Disc-Tweaks/releases/tag/v2.1.0-beta1) |
 | **1.20.2 - 1.20.6** |  [**v2.0.0**](https://github.com/Classic36-Media/Classics-Disc-Tweaks/releases/tag/v2.0.0) |
 | **1.20 - 1.20.1** |  [**v0.4.3**](https://github.com/Classic36-Media/Classics-Disc-Tweaks/releases/tag/v0.4.3) |
 
