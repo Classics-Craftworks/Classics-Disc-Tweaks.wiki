@@ -1,11 +1,11 @@
 Welcome to the Classic's Disc Tweaks wiki!
 
-## What the pack does
+## Overview
 
-* Makes all vanilla music discs 1 pixel wider
-* Simplifies the design of newer (1.16+) discs to better match older discs, while still keeping them recognisable
+* Expands all music discs by 1 pixel
+* Refines newer (1.16+) disc textures to better match the style of older discs, while keeping them visually distinct
 
-![image](https://i.imgur.com/Y0qPn7E.gif)
+![image](https://i.imgur.com/zdRCYrV.gif)
 
 ## Versions
 
