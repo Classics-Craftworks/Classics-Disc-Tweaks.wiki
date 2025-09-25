@@ -3,7 +3,7 @@
 ### 1.21.9
 | Minecraft Version | Pack Version |
 | :--: | :--: |
-| 25w37a - 1.21.9-pre4 | [v3.0.0-pre4](https://modrinth.com/resourcepack/classics-disc-tweaks/version/v3.0.0-pre4) |
+| 25w37a - 1.21.9-rc1 | [v3.0.0-pre4](https://modrinth.com/resourcepack/classics-disc-tweaks/version/v3.0.0-pre4) |
 | 25w36a - 25w36b | [v3.0.0-pre3](https://modrinth.com/resourcepack/classics-disc-tweaks/version/v3.0.0-pre3) |
 | 25w35a | [v3.0.0-pre1](https://modrinth.com/resourcepack/classics-disc-tweaks/version/v3.0.0-pre1) |
 | 25w31a - 25w34b | [v3.0.0-beta2](https://modrinth.com/resourcepack/classics-disc-tweaks/version/v3.0.0-beta2) |
