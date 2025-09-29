@@ -11,7 +11,7 @@ Welcome to the Classic's Disc Tweaks wiki!
 
 Here you can find a list of all previous versions of the resource pack.
 
-* [Versions](https://github.com/Classic36-Media/Classics-Disc-Tweaks/wiki/Versions)
+* [Versions](https://github.com/Classics-Craftworks/Classics-Disc-Tweaks/wiki/Versions)
 
 ***
 
