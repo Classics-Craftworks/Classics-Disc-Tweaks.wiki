@@ -5,7 +5,7 @@ Welcome to the Classic's Disc Tweaks wiki!
 * Expands all music discs by 1 pixel
 * Refines newer (1.16+) disc textures to better match the style of older discs, while keeping them visually distinct
 
-![image](https://i.imgur.com/zdRCYrV.gif)
+![image](https://i.postimg.cc/qMDZ5gnY/v3-1.gif)
 
 ## Versions
 
