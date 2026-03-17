@@ -3,7 +3,7 @@
 ### 26.1
 | Minecraft Version | Pack Version |
 | :--: | :--: |
-| 26.1-snap-1 - 26.1-pre-2 | [v3.2.0-pre1](https://modrinth.com/resourcepack/classics-disc-tweaks/version/v3.2.0-pre1) |
+| 26.1-snap-1 - 26.1-pre-3 | [v3.2.0-pre1](https://modrinth.com/resourcepack/classics-disc-tweaks/version/v3.2.0-pre1) |
 
 ## 1.21
 
