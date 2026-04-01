@@ -1,9 +1,9 @@
 ## 2026
 
-### 26.1
+### 26.1 - 26.1.1
 | Minecraft Version | Pack Version |
 | :--: | :--: |
-| **26.1** | [**v3.2.0**](https://modrinth.com/resourcepack/classics-disc-tweaks/version/v3.2.0) |
+| **26.1 - 26.1.1** | [**v3.2.0**](https://modrinth.com/resourcepack/classics-disc-tweaks/version/v3.2.0) |
 | 26.1-snap-1 - 26.1-rc-3 | [v3.2.0-pre1](https://modrinth.com/resourcepack/classics-disc-tweaks/version/v3.2.0-pre1) |
 
 ## 1.21
