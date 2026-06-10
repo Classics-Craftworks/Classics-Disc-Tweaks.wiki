@@ -3,7 +3,7 @@
 ### 26.1 - 26.2
 | Minecraft Version | Pack Version |
 | :--: | :--: |
-| 26.1 - 26.2-pre-5 | [v3.3.0-pre.1](https://modrinth.com/resourcepack/classics-disc-tweaks/version/v3.3.0-pre.1) |
+| 26.1 - 26.2-pre-6 | [v3.3.0-pre.1](https://modrinth.com/resourcepack/classics-disc-tweaks/version/v3.3.0-pre.1) |
 | **26.1 - 26.1.2** | [**v3.2.0**](https://modrinth.com/resourcepack/classics-disc-tweaks/version/v3.2.0) |
 | 26.1-snap-1 - 26.1-rc-3 | [v3.2.0-pre1](https://modrinth.com/resourcepack/classics-disc-tweaks/version/v3.2.0-pre1) |
 
